@@ -92,8 +92,9 @@ def main():
             pts.append((x0 + i * step + (6 - row) * 4, y_base - math.sqrt(c / peak) * amp))
         d = smooth(pts)
         fill = f'{d} L{pts[-1][0]:.1f} {y_base + 30} L{pts[0][0]:.1f} {y_base + 30} Z'
-        s.add(f'<path d="{fill}" fill="{INK}" fill-opacity=".92"/>')
-        s.add(f'<path d="{d}" fill="none" stroke="{MUTE}" stroke-opacity="{0.22 + row * 0.07:.2f}" stroke-width="1.2"/>')
+        s.add(f'<g class="rg" style="animation-delay:{row * 0.14:.2f}s"><path d="{fill}" fill="{INK}" fill-opacity=".92"/>'
+              f'<path d="{d}" fill="none" stroke="{MUTE}" stroke-opacity="{0.22 + row * 0.07:.2f}" stroke-width="1.2"/></g>')
+    s.css.append('.rg{animation:rise 1.6s cubic-bezier(.22,1,.36,1) both}@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}')
 
     # the road: weekly totals, in front
     wk = [sum(c for _, c in w) for w in weeks]
