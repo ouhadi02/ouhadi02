@@ -3,12 +3,12 @@
 <p align="center">
   <a href="https://rihla-portfolio.vercel.app"><img src="assets/btn-rihla.svg" alt="Enter Rihla, my portfolio" height="48"></a>
   <a href="https://rihla-portfolio.vercel.app/cv/CV_Chaimae_Ouhadi_EN.pdf"><img src="assets/btn-cv.svg" alt="Download my résumé (PDF)" height="48"></a>
-  <a href="https://www.linkedin.com/in/ouhadi-chaimae/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="48"></a>
+  <a href="https://www.linkedin.com/in/ouhadi-chaimae/"><img src="assets/btn-linkedin-r.svg" alt="LinkedIn" height="48"></a>
 </p>
 
 <br>
 
-<img src="assets/h-about.svg" alt="01 About: hi, I am Chaimae" width="100%">
+<img src="assets/h-about-r.svg" alt="01 About: hi, I am Chaimae" width="100%">
 
 I'm a final-year **AI engineering** student at **ENSA Al Hoceima** (Digital transformation and AI), in Morocco. Before that: a Mathematical Sciences baccalaureate with honours, then two years of MPSI preparatory classes, where I learned that the right answer is not enough: you have to be able to retrace the whole path to it.
 
@@ -26,11 +26,11 @@ I'm looking for a **6-month final-year internship (PFE) from January 15, 2027**,
 
 <br>
 
-<img src="assets/h-experience.svg" alt="03 Experience" width="100%">
+<img src="assets/h-experience-r.svg" alt="03 Experience" width="100%">
 
 <p>
-  <img src="assets/exp-acs.svg" alt="Atlas Cloud Services, July to August 2026: engineering internship on optimising LLM inference on GPUs. Confidential internship: only the mission and method are shown." width="49%">
-  <img src="assets/exp-cri.svg" alt="CRI Draa-Tafilalet, July 2025: introductory internship, inventory management web application built from a process analysis." width="49%">
+  <img src="assets/exp-acs-r.svg" alt="Atlas Cloud Services, July to August 2026: engineering internship on optimising LLM inference on GPUs. Confidential internship: only the mission and method are shown." width="49%">
+  <img src="assets/exp-cri-r.svg" alt="CRI Draa-Tafilalet, July 2025: introductory internship, inventory management web application built from a process analysis." width="49%">
 </p>
 
 <br>

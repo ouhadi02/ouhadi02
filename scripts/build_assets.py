@@ -405,11 +405,11 @@ def featured():
 
 
 EXPERIENCES = [
-    ('exp-acs.svg', 'acs', 'Jul – Aug 2026 · 2 months', 'Atlas Cloud Services',
+    ('exp-acs-r.svg', 'acs', 'Jul – Aug 2026 · 2 months', 'Atlas Cloud Services',
      [('role', 'Engineering internship (PFA) · Optimising LLM inference on GPUs'),
       ('p', 'I built and ran comparable tests across configurations, then analysed what each one costs in latency, throughput, GPU memory and answer quality. A dashboard makes these trade-offs readable.')],
      ['Python', 'LLM', 'GPU', 'Streamlit'], 'Confidential internship: only the mission and method are shown.'),
-    ('exp-cri.svg', 'cri', 'Jul 2025 · 1 month', 'CRI Drâa-Tafilalet',
+    ('exp-cri-r.svg', 'cri', 'Jul 2025 · 1 month', 'CRI Drâa-Tafilalet',
      [('role', 'Introductory internship · Digitalisation division'),
       ('p', 'Before writing any code, I analysed and modelled the division’s processes to find what could be automated. I then built an inventory management web application from those needs.')],
      ['PHP', 'Laravel', 'BPMN'], None),
@@ -560,10 +560,10 @@ def main():
     hero()
     button('btn-rihla.svg', 'Enter Rihla, my portfolio', primary=True)
     button('btn-cv.svg', 'Résumé (PDF)', arrow='↓')
-    button('btn-linkedin.svg', 'LinkedIn', arrow='↗')
-    header('h-about.svg', '01', 'About', 'Hi, I am Chaimae.')
+    button('btn-linkedin-r.svg', 'LinkedIn', arrow='↗')
+    header('h-about-r.svg', '01', 'About', 'Hi, I am Chaimae.')
     header('h-journey.svg', '02', 'Journey', 'From the first theorem to the first model.')
-    header('h-experience.svg', '03', 'Experience', 'Two internships, one method.')
+    header('h-experience-r.svg', '03', 'Experience', 'Two internships, one method.')
     header('h-projects.svg', '04', 'Projects', 'Each project starts with a question.')
     header('h-skills.svg', '05', 'Skills', 'Wired to the work that proves them.')
     header('h-terrain.svg', '06', 'Terrain', 'Every commit raises the ground.')
